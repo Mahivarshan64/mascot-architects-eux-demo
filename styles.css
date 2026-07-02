@@ -1,6 +1,6 @@
 /* ============================================
-   ZAVIA DESIGNS — Global Styles
-   Premium Interior Design Agency
+   MASCOT ARCHITECT — Global Styles
+   Premium Architecture & Interior Design Studio
    ============================================ */
 
 /* --- CSS Variables --- */
@@ -11,9 +11,9 @@
   --white: #FFFFFF;
   --white-soft: #F5F5F5;
   --white-muted: #AAAAAA;
-  --emerald: #1B5E42;
-  --emerald-light: #247A56;
-  --emerald-glow: rgba(27, 94, 66, 0.15);
+  --emerald: #8A7355;
+  --emerald-light: #A48B6C;
+  --emerald-glow: rgba(138, 115, 85, 0.15);
   --gold: #B8860B;
   --gold-light: #D4A017;
   --border: rgba(255, 255, 255, 0.08);

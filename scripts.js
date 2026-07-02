@@ -1,5 +1,5 @@
 /* ============================================
-   ZAVIA DESIGNS — Scripts
+   MASCOT ARCHITECT — Scripts
    ============================================ */
 
 (function () {
@@ -158,14 +158,14 @@
       }
 
       // Build WhatsApp message
-      var waMsg = 'Hello Zavia Designs!\n\n';
+      var waMsg = 'Hello Mascot Architect!\n\n';
       waMsg += 'Name: ' + name.value.trim() + '\n';
       waMsg += 'Email: ' + email.value.trim() + '\n';
       if (projectType && projectType.value) waMsg += 'Project Type: ' + projectType.value + '\n';
       if (budget && budget.value) waMsg += 'Budget Range: ' + budget.value + '\n';
       waMsg += '\nMessage:\n' + message.value.trim();
 
-      var waUrl = 'https://wa.me/918899103033?text=' + encodeURIComponent(waMsg);
+      var waUrl = 'https://wa.me/919944274705?text=' + encodeURIComponent(waMsg);
 
       showFormMessage(formMessage, 'Redirecting to WhatsApp...', 'success');
 
